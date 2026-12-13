@@ -117,7 +117,7 @@ function showPhoto() {
 
     const photoNumber = photoSequence[currentPhoto];
 
-    photo.src = `photos/photo${photoNumber}.jpg`;
+    photo.src = `photo${photoNumber}.jpg`;
 
     caption.textContent =
         `Memory ${currentPhoto + 1} ❤️`;
@@ -193,7 +193,7 @@ function showGallery() {
 
         const img = document.createElement("img");
 
-        img.src = `photos/photo${number}.jpg`;
+        img.src = `photo${number}.jpg`;
 
         img.alt = `Memory ${number}`;
 
