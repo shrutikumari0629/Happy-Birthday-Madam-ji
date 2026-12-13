@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Jyoti ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- FIRST SCREEN -->
+
+    <section id="welcome" class="screen">
+
+        <div class="welcome-content">
+
+            <div class="cake">🎂</div>
+
+            <h1>Happy Birthday</h1>
+
+            <h2> Jyoti Ji ❤️</h2>
+
+            <p><i>To my jigar ka tukara... 💟</i></p>
+
+            <p class="subtitle"><i>
+                Some people make life beautiful
+                just by being in it...💌</i>
+            </p>
+
+            <button onclick="startMemories()">
+                Open Your Surprise ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMORIES SCREEN -->
+
+    <section id="memories" class="screen hidden">
+
+        <h1 class="memory-heading">
+            Our Memories ♡
+        </h1>
+
+        <div class="photo-container">
+
+            <div class="polaroid" id="polaroid">
+
+                <img id="memoryPhoto" src="photos/photo1.jpg"
+                    alt="Our Memory">
+
+                <p id="photoCaption">
+                    A beautiful memory ❤️
+                </p>
+
+            </div>
+
+        </div>
+
+        <p id="compliment" class="compliment"></p>
+
+        <p id="counter">01 / 18</p>
+
+        <button id="nextButton" onclick="nextPhoto()">
+            Next Memory →
+        </button>
+
+    </section>
+
+
+    <!-- FINAL SCREEN -->
+
+    <section id="ending" class="screen hidden">
+
+        <div class="ending-content">
+
+            <div class="cake">🎂</div>
+
+            <h1>That's Our memories ❤️</h1>
+
+            <p>
+                Happy Birthday once again, Madam ji!
+            </p>
+
+            <p>
+                Thank you for being a beautiful
+                part of my life....💗</p>
+
+             <p> PARTY KAB DE RAHI HO 😁!
+            </p>
+
+            <h2>Sada khush rahe...apne jivan mai aage bade aur apna dhayan rakhe...❣️✨</h2>
+            <h2>Our Beautiful Memories 📸</h2>
+
+            <div id="photoGallery" class="photo-gallery"></div>
+             
+             <button onclick="rewatch()">
+                ↻ Rewatch Our Memories
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #211522;
+    color: #f9e5b5;
+    font-family: Georgia, serif;
+    overflow-x: hidden;
+}
+
+.screen {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Welcome screen */
+
+#welcome {
+    background:
+    radial-gradient(circle, #60402e, #211522 75%);
+}
+
+.welcome-content h1 {
+    font-size: clamp(38px, 8vw, 65px);
+    color: #f6d58b;
+    margin: 15px;
+}
+
+.welcome-content h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.welcome-content p {
+    font-size: 20px;
+    margin: 12px;
+}
+
+.subtitle {
+    color: #e5c9aa;
+    font-style: italic;
+}
+
+.cake {
+    font-size: 65px;
+    animation: float 2s infinite ease-in-out;
+}
+
+/* Buttons */
+
+button {
+    background: linear-gradient(
+        135deg,
+        #f7d68e,
+        #c18b40
+    );
+
+    color: #301d20;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 28px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #f7d68e;
+}
+
+/* Memories */
+
+#memories {
+    background:
+    radial-gradient(circle, #49302e, #211522 80%);
+}
+
+.memory-heading {
+    font-size: clamp(32px, 6vw, 48px);
+    color: #f7d68e;
+    margin-bottom: 30px;
+}
+
+.photo-container {
+    perspective: 1000px;
+}
+
+.polaroid {
+    background: #fff8e9;
+    padding: 12px 12px 30px;
+    width: min(310px, 80vw);
+    border-radius: 4px;
+    box-shadow: 0 10px 35px #0008;
+    animation: appear 1s ease;
+}
+
+.polaroid img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.polaroid p {
+    color: #533c36;
+    font-size: 18px;
+    padding-top: 16px;
+}
+
+.compliment {
+    font-size: 19px;
+    margin: 25px 10px 10px;
+    max-width: 500px;
+    line-height: 1.6;
+    color: #f8dfad;
+    font-style: italic;
+    animation: fade 1s ease;
+}
+
+#counter {
+    margin-top: 15px;
+    color: #d5b87e;
+    letter-spacing: 3px;
+}
+
+/* Ending */
+
+#ending {
+    background:
+    radial-gradient(circle, #60402e, #211522 75%);
+}
+
+.ending-content h1 {
+    font-size: clamp(30px, 6vw, 48px);
+    color: #f7d68e;
+    margin: 20px;
+}
+
+.ending-content p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin: 20px;
+}
+
+.ending-content h2 {
+    font-size: 23px;
+    margin-top: 25px;
+    color: #f7d68e;
+}
+
+/* Animations */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Mobile */
+
+@media(max-width: 500px) {
+
+    .polaroid img {
+        height: 300px;
+    }
+
+    .compliment {
+        font-size: 17px;
+    }
+
+}
+/* All Photos Gallery */
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    width: 100%;
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+.photo-gallery img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border: 4px solid #f7d68e;
+    border-radius: 8px;
+    animation: appear 0.8s ease both;
+    box-shadow: 0 5px 15px #0008;
+}
+
+@media(max-width: 500px) {
+    .photo-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
